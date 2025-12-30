@@ -1,5 +1,5 @@
 [project]
-name = "naptha-automcp"
+name = "iflow-mcp_NapthaAI_automcp"
 version = "0.1.1"
 description = "Convert tool, agents and orchestrators from existing agent frameworks to MCP servers"
 readme = "README.md"
@@ -25,3 +25,5 @@ packages = ["automcp"]
 
 [project.scripts]
 automcp = "automcp.cli:main"
+serve_stdio = "run_mcp:serve_stdio"
+serve_sse = "run_mcp:serve_sse"
